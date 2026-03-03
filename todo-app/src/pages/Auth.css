@@ -1,0 +1,17 @@
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 84vh;
+  background: linear-gradient(-135deg, rgb(0, 0, 177), aqua);
+  background-repeat: no-repeat;
+  background-size: cover;
+
+}
+.auth-container {
+  margin-top: 100px;
+  margin-bottom: 50px;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  background-color: white;
+}
